@@ -1,0 +1,10 @@
+Breakout-Rooms
+- Möglichkeit in Besprechungen die Teilnehmenr in einzelne Gruppenräume zu unterteilen
+- neues Symbol oben anklicken 
+- Räume erstellen und Teilnehmer autom. oder manuelle einteilen
+- Räume starten (Teilnehmer werden aus dem Hauptfenster in einzelne Räume verschoben)
+- Man kann es so einstellen, dass die Teilnehmer selbst wieder zu dem Hauptfenster zurückkehren können
+  oder der Organisator das nur kann.
+- Der Organisator kann sich in die Räume einschalten und auch allen Räumen eine Meldung senden
+
+Für DesktopClient mit der neuen Erfahrung bzw. der Einstellung -> 
